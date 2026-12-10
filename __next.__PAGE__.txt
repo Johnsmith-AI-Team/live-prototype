@@ -3,10 +3,10 @@
 4:"static/chunks/429-824ba1b25db7b75d.js"
 5:"static/chunks/858-367eedf85daa821c.js"
 6:"static/chunks/857-839f5a5295e642ea.js"
-7:"static/chunks/475-3008c0a9ce322808.js"
-8:"static/chunks/719-cc3ae0505a460541.js"
+7:"static/chunks/475-7cef1dbb87175a95.js"
+8:"static/chunks/719-f4006f826683bae4.js"
 9:"static/chunks/app/page-0ef0fa9f2b6b29f9.js"
-a:I[5118,["314","$3","429","$4","858","$5","857","$6","475","$7","719","$8","974","$9"],"Workspace"]
+a:I[4342,["314","$3","429","$4","858","$5","857","$6","475","$7","719","$8","974","$9"],"Workspace"]
 b:I[1898,[],"OutletBoundary"]
 c:"$Sreact.suspense"
 10:"ViewportBoundary"
@@ -17,7 +17,7 @@ c:"$Sreact.suspense"
 :HL["/live-prototype/_next/static/css/6e70313807abf4ef.css","style"]
 f:X
 1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$La",null,{"scene":"live"}],[["$","link","0",{"rel":"stylesheet","href":"/live-prototype/_next/static/css/6e70313807abf4ef.css","precedence":"next"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$f"}}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"直播内容 · Aurora Beauty"}],["$","link","1",{"rel":"icon","href":"/live-prototype/design/monogram.svg"}],["$","$L14","2",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"qJ8BzzSR3XCJA2hfxIE5Y"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","link","0",{"rel":"icon","href":"/live-prototype/design/monogram.svg"}],["$","$L14","1",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$f"}},"u":"$@16","b":"r7hcJgv1C7193Uj1AvFA7"}
 d:null
 16:true
 f:300

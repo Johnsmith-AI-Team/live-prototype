@@ -4,7 +4,7 @@
 b:"static/chunks/314-81201a48ea635918.js"
 c:"static/chunks/429-824ba1b25db7b75d.js"
 d:"static/chunks/857-839f5a5295e642ea.js"
-e:"static/chunks/475-3008c0a9ce322808.js"
+e:"static/chunks/475-7cef1dbb87175a95.js"
 f:"static/chunks/app/script/%5Bview%5D/page-de139301ddcfeba6.js"
 10:I[2331,["314","$b","429","$c","857","$d","475","$e","174","$f"],"DeskPreview"]
 11:I[1898,[],"OutletBoundary"]
@@ -21,7 +21,7 @@ f:"static/chunks/app/script/%5Bview%5D/page-de139301ddcfeba6.js"
 a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$L10",null,{"view":"compliance"}],[["$","link","0",{"rel":"stylesheet","href":"/live-prototype/_next/static/css/6e70313807abf4ef.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"view","t":"d","k":"compliance","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"script","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"直播内容 · Aurora Beauty"}],["$","link","1",{"rel":"icon","href":"/live-prototype/design/monogram.svg"}],["$","$L19","2",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$7"}},"u":"$@1b","b":"qJ8BzzSR3XCJA2hfxIE5Y"}
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"直播内容 · Aurora Beauty"}],["$","link","1",{"rel":"icon","href":"/live-prototype/design/monogram.svg"}],["$","$L19","2",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$7"}},"u":"$@1b","b":"r7hcJgv1C7193Uj1AvFA7"}
 13:null
 1b:true
 7:300
